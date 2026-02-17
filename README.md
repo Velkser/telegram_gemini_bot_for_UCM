@@ -1,5 +1,7 @@
 # 🤖 Inteligentný Telegram Bot s Gemini AI
 
+Vytvorené na základe seminárnej práce, ktorú som napísal, aby som získal známku na univerzite. 
+
 Moderný Telegram bot využívajúci umelú inteligenciu Google Gemini 2.0 Flash na generovanie inteligentných odpovedí v reálnom čase. Bot si pamätá kontext konverzácie a poskytuje personalizované odpovede pre každého používateľa.
 
 ## ✨ Vlastnosti
